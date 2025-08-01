@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +35,38 @@
   to {
     transform: rotate(360deg);
   }
+} */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  
 }
+
+@media (max-width: 850px) {
+  .login {
+    max-width: 90%;
+    padding: 20px;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  .login {
+    max-width: 95%;
+    padding: 16px;
+    flex-direction: column;
+    overflow: auto;
+
+  }
+}
+
+.even-row {
+  background-color: #cde3f2;
+}
+
+.odd-row {
+  background-color: #ffffff;
+}
+
